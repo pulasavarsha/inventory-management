@@ -1,0 +1,6 @@
+__MACOSX/
+.DS_Store
+application_fa93g/cache/*
+!application_fa93g/cache/index.html
+application_fa93g/logs/*
+!application_fa93g/logs/index.html
